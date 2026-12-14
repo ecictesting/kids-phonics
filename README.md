@@ -23,14 +23,14 @@ Live site (GitHub Pages): https://ecictesting.github.io/kids-phonics/
 
 1. Edit the files in this repo (or ask RUMI in Muse to edit and push).
 2. Commit/push to `main`.
-3. GitHub Actions (`.github/workflows/pages.yml`) deploys to GitHub Pages
-   automatically, usually within a couple of minutes.
+3. GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root)
+   redeploys automatically, usually within a couple of minutes.
 4. To roll back, revert the commit and push again.
 
 Note: `index.html` is a self-contained export (audio/images embedded as
 text) because the push route used to publish this repo only accepts UTF-8
-text files. Large exports may be split into `assets-*.js` chunks loaded by
-`index.html`; keep them together when editing.
+text files. The app bundle is split into `parts/app-*.txt` chunks that `index.html`
+fetches and reassembles in order; keep them together when editing.
 
 ## Phase 2: enable shared sync with Supabase (free)
 
