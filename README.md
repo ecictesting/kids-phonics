@@ -1,8 +1,10 @@
 # 小朋友 Phonics 練習 (Kids Phonics)
 
 A kids phonics practice game playable in any browser — no Muse needed.
-Elsa/Rumi animated interface, 9 levels, 689 built-in words
-(469 phonics + 220 sight words), natural American English audio,
+Elsa/Rumi animated interface, 1,105 built-in words
+(885 Elsa phonics + 220 Rumi sight words), natural British English audio,
+word-status marking (unlearned/learning/known/review), daily 10,
+sentence reading, parent progress page and single-word segmentation lookup,
 sight words read once with a 0.35×–1.00× speed slider (default 0.55×),
 parent area for adding/editing/deleting custom words, stars/progress and
 spaced repetition (Leitner boxes 1–5).
