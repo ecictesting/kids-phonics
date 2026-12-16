@@ -7,7 +7,8 @@ word-status marking (unlearned/learning/known/review), daily 10,
 sentence reading, parent progress page and single-word segmentation lookup,
 sight words read once with a 0.35×–1.00× speed slider (default 0.55×),
 parent area for adding/editing/deleting custom words, stars/progress and
-spaced repetition (Leitner boxes 1–5).
+spaced repetition (Leitner boxes 1–5), and an i-Learner Magic Phonics
+Level 2 school-sync mode (Lesson 1–13, default Lesson 3).
 
 Live site (GitHub Pages): https://ecictesting.github.io/kids-phonics/
 
@@ -31,7 +32,7 @@ Live site (GitHub Pages): https://ecictesting.github.io/kids-phonics/
 
 Note: `index.html` is a self-contained export (audio/images embedded as
 text) because the push route used to publish this repo only accepts UTF-8
-text files. The app bundle is split into `parts/app-*.txt` chunks that `index.html`
+text files. The app bundle is split into `parts/sc-*.txt` chunks that `index.html`
 fetches and reassembles in order; keep them together when editing.
 
 ## Phase 2: enable shared sync with Supabase (free)
