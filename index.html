@@ -52,7 +52,7 @@ html,body{margin:0;padding:0;background:#16265c;min-height:100%}
 <noscript>呢個遊戲需要開 JavaScript 先玩到。</noscript>
 <script>
 (function(){
-  var parts=["parts/sc-00.txt", "parts/sc-01.txt", "parts/sc-02.txt", "parts/sc-03.txt", "parts/sc-04.txt", "parts/sc-05.txt", "parts/sc-06.txt", "parts/sc-07.txt", "parts/sc-08.txt", "parts/sc-09.txt", "parts/sc-10.txt", "parts/sc-11.txt", "parts/sc-12.txt", "parts/sc-13.txt", "parts/sc-14.txt", "parts/sc-15.txt", "parts/sc-16.txt", "parts/sc-17.txt", "parts/sc-18.txt", "parts/sc-19.txt", "parts/sc-20.txt", "parts/sc-21.txt", "parts/sc-22.txt", "parts/sc-23.txt", "parts/sc-24.txt", "parts/sc-25.txt", "parts/sc-26.txt", "parts/sc-27.txt", "parts/sc-28.txt"];
+  var parts=["parts/am-00.txt", "parts/am-01.txt", "parts/am-02.txt", "parts/am-03.txt", "parts/am-04.txt", "parts/am-05.txt", "parts/am-06.txt", "parts/am-07.txt", "parts/am-08.txt", "parts/am-09.txt", "parts/am-10.txt", "parts/am-11.txt", "parts/am-12.txt", "parts/am-13.txt", "parts/am-14.txt", "parts/am-15.txt", "parts/am-16.txt", "parts/am-17.txt", "parts/am-18.txt", "parts/am-19.txt", "parts/am-20.txt", "parts/am-21.txt", "parts/am-22.txt", "parts/am-23.txt", "parts/am-24.txt", "parts/am-25.txt", "parts/am-26.txt", "parts/am-27.txt", "parts/am-28.txt"];
   var done=0,bar=document.getElementById("kp-loading-bar"),txt=document.getElementById("kp-loading-text");
   function progress(){done++;var pct=Math.round(done/parts.length*100);if(bar)bar.style.width=pct+"%";if(txt)txt.textContent="Elsa 同 Rumi 準備緊… "+pct+"%";}
   Promise.all(parts.map(function(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u+" "+r.status);return r.text();}).then(function(t){progress();return t;});})).then(function(texts){
