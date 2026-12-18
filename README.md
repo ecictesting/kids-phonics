@@ -33,7 +33,7 @@ Live site (GitHub Pages): https://ecictesting.github.io/kids-phonics/
 
 Note: `index.html` is a self-contained export (audio/images embedded as
 text) because the push route used to publish this repo only accepts UTF-8
-text files. The app bundle is split into `parts/sc-*.txt` chunks that `index.html`
+text files. The app bundle is split into `parts/rm-*.txt` chunks that `index.html`
 fetches and reassembles in order; keep them together when editing.
 
 ## Phase 2: enable shared sync with Supabase (free)
